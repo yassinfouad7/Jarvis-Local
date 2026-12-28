@@ -1,0 +1,20 @@
+JARVIS LOCAL     0.9.0-beta.2     Windows x64
+
+1. Extract the ZIP. Open the folder containing Setup.cmd.
+2. Install uv if necessary. Open PowerShell and run
+   winget install --id astral-sh.uv -e
+3. Load a local chat model in LM Studio and start its server.
+   Note the server port. This PC used 1235. Other PCs often use 1234.
+4. Double-click Setup.cmd. Let it finish downloading the speech models.
+5. Double-click Connect Model.cmd, enter the port and choose your model.
+6. Double-click Start Jarvis.cmd and wait for Listening.
+7. Say "Hey Jarvis, what time is it?"
+
+The JARVIS voice and wake word are enabled by default. Ctrl+M mutes listening.
+Open Settings to enable desktop actions, online lookups or location.
+Check Setup.cmd diagnoses missing dependencies and model connection problems.
+Create Shortcut.cmd adds a separate desktop shortcut if you want one.
+
+For Ollama, use 11434 and select a local chat model. See docs/MODELS.md.
+Read README.md for commands and troubleshooting. For personal, noncommercial
+use. See THIRD_PARTY.md.
